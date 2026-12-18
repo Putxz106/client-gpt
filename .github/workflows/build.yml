@@ -37,3 +37,4 @@ jobs:
           name: putxz-client-gpt
           path: build/libs/*.jar
           if-no-files-found: error
+
