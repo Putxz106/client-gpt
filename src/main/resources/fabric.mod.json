@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "putxz_client",
+  "version": "${version}",
+  "name": "PUTXZ CILENT",
+  "description": "Client-side FPS and utility mod for Minecraft 1.21.11",
+  "authors": ["Putxz"],
+  "environment": "client",
+  "entrypoints": { "client": ["com.putxz.client.PutzxClient"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
